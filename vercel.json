@@ -50,6 +50,16 @@
       "source": "/book",
       "destination": "/?buy=call",
       "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/#leads",
+      "permanent": true
+    },
+    {
+      "source": "/apply",
+      "destination": "/?buy=call",
+      "permanent": true
     }
   ]
 }
